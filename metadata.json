@@ -1,0 +1,8 @@
+{
+  "name": "Notes PDF by Rudraksh",
+  "description": "A notes app that lets you create and export PDF documents",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
